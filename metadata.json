@@ -1,0 +1,5 @@
+{
+  "name": "God Mode Video Robot",
+  "description": "A web-based interface for the God Mode Video Robot v33.1. Configure and generate high-quality videos with automated captions, TTS, semantic figures, B-roll, and more, powered by a robust backend.",
+  "requestFramePermissions": []
+}
